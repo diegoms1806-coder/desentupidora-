@@ -405,6 +405,27 @@ ul {
     color: var(--primary-blue);
 }
 
+.map-embed {
+    width: 100%;
+    max-width: 1000px;
+    height: 380px;
+    margin: 28px auto 0;
+    overflow: hidden;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    background: #e9ecef;
+}
+
+.map-embed iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+@media (max-width: 600px) {
+    .map-embed { height: 320px; }
+}
+
 /* =========================================
    SERVIÇOS
    ========================================= */
@@ -1061,10 +1082,18 @@ main[hidden]{display:none}
     <section class="section">
         <div class="container text-center fade-in-up">
             <h2>Área de Atendimento</h2>
-            <p>Atendemos <strong>todos os bairros de Maringá</strong> (Zona 1 a Zona 70, Avenida Brasil, Mandacaru, Parque Tarumã, etc.) e cidades vizinhas como Sarandi, Paiçandu e Marialva.</p>
-            <div class="map-placeholder">
-                <i class="fas fa-map-marked-alt"></i>
-                <span>Mapa de Maringá e Região</span>
+            <p>Atendemos <strong>Maringá e região.</strong></p>
+            <div class="map-embed">
+                <iframe
+                    title="Mapa da região de atendimento — Maringá, Paraná"
+                    src="https://www.google.com/maps?q=Maring%C3%A1%2C%20Paran%C3%A1%2C%20Brasil&z=12&output=embed"
+                    width="100%"
+                    height="380"
+                    style="border:0;"
+                    allowfullscreen
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
             </div>
         </div>
     </section>
